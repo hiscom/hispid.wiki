@@ -3,7 +3,7 @@ We would like to achieve the following:
 # '''Add new terms where required.'''
 # '''Update definitions where required.'''
 # '''Review HISPID vocabularies.'''
-# '''Review ABCD and Darwin Core mapping.''' Previous editions of HISPID have always come with the transfer format included; in HISPID 1–4 this was a custom format that looks similar to JSON and in HISPID 5 it is ABCD 2.06 (XML). We want to decouple the standard from the transfer format, so that it becomes possible to exchange HISPID data in both in Darwin Core and ABCD, or in any other format that someone cares to make a mapping for.
+# '''Review ABCD and Darwin Core mapping.''' Previous editions of HISPID have always come with the transfer format included; in HISPID 1–4 this was a custom format that looks similar to JSON and in HISPID 5 it is ABCD 2.06 (XML). We want to decouple the standard and the transfer format, so that it becomes possible to exchange HISPID data in both in Darwin Core and ABCD, or in any other format that someone cares to make a mapping for.
 # '''Images''' and '''DNA sequences.''' We have agreed to make images and DNA sequences part of the HISPID review, even though we still have to decide whether they should be included in HISPID or not.
 # '''Full documentation''' with examples and hints on how the term can be implemented in a collections database.
 # '''A standard way to store the standard (HISPID) and a mechanism to easily update the standard'''.
