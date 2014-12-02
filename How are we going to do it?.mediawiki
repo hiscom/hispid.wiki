@@ -7,7 +7,7 @@ The HISPID review is a whole herbarium community project. In order to maximise i
 * At the workshop the HISPID Review working group will finalise the list of terms and their definitions and vocabularies (if any), as well as the ABCD and Darwin Core mappings.
 * The draft standard that will come out of the workshop will be published in this GitHub project and there will be another (limited) opportunity for the community to comment.
 * After a reasonable amount of time for community consultation, we will publish the final standard.
-* Working group, hopefully with help from other members of the herbarium community will complete the documentation for the new standard.
+* Working group, hopefully with help from other members of the herbarium community, will complete the documentation for the new standard.
 * The new standard and any related documents will live on GitHub under the HISCOM organisation (where the HISPID Review repository lives as well).
 
 
