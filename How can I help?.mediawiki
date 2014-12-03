@@ -4,5 +4,14 @@ In order to report or comment on issues you need to set up a GitHub account, whi
 
 The starting point for terms, definitions and vocabularies is [http://hiscom.rbg.vic.gov.au/wiki/HISPID_3 HISPID 3]. The starting point for the ABCD mapping is [http://hiscom.rbg.vic.gov.au/wiki/HISPID_5_for_HISPID_Users HISPID 5 for HISPID Users] on the HISCOM Wiki. This document is actually also the starting point for the terms, definitions and vocabularies, but HISPID 3 has more documentation. When there is a conflict between HISPID 3 and HISPID 5, HISPID 5 is the starting point. The Darwin Core mapping of all element that we currently make available through AVH can be found on the [http://hiscom.rbg.vic.gov.au/wiki/AVH_data AVH data] page, also on the HISCOM Wiki.
 
+Other relevant resources are:
+* Darwin Core: http://darwincore.googlecode.com/svn/trunk/terms/index.htm
+* ABCD: http://wiki.tdwg.org/twiki/bin/view/ABCD/AbcdConcepts
+* Audubon Core (for image metadata): http://terms.tdwg.org/wiki/Audubon_Core_Term_List
+* Global Genome Biodiversity Network (GGBN; for DNA sequence metadata): 
+** Material Sample: http://rs.gbif.org/sandbox/core/dwc_material_sample.xml
+** Amplification: http://rs.gbif.org/sandbox/extension/ggbn_amplification.xml
+** Several more extensions: http://rs.gbif.org/sandbox/extension/
+
 
 &lt; [[How are we going to do it?]]
