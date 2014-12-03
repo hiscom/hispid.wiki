@@ -14,4 +14,4 @@ Other relevant resources are:
 ** Several more extensions: http://rs.gbif.org/sandbox/extension/
 
 
-&lt; [[How are we going to do it?]]
+&lt; [[How are we going to do it?]] | [[Where are the issues?]]
