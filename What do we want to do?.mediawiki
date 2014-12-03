@@ -7,3 +7,6 @@ We would like to achieve the following:
 # '''Images''' and '''DNA sequences.''' We have agreed to make images and DNA sequences part of the HISPID review, even though we still have to decide whether they should be included in HISPID or not.
 # '''Full documentation''' with examples and hints on how the term can be implemented in a collections database.
 # '''A standard way to store the standard (HISPID) and a mechanism to easily update the standard'''.
+
+
+&lt; [[Home|Welcome]] | [[How are we going to do it?]] &gt;
