@@ -11,3 +11,6 @@ The HISPID review is a whole herbarium community project. In order to maximise i
 * The new standard and any related documents will live on GitHub under the HISCOM organisation (where the HISPID Review repository lives as well).
 
 
+&lt; [[What do we want to do?]] | [[How can I help?]] &gt;
+
+
