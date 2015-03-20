@@ -7,5 +7,4 @@ to be agreed
 ## Labels with special meaning
 * **for voting**:  agreement has been reached on this issue and it is ready for ratification by HISCOM
 
-
-
+[A git-based branching model for discussion](http://nvie.com/posts/a-successful-git-branching-model/)
