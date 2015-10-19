@@ -8,7 +8,7 @@ vocabulary/*.xml
 
 ## Modifying terms
 * issue to be logged for terms to add/modified
-** backgound/explanation to be provided
+*  backgound/explanation to be provided
 
 
 ## Modifying vocabulary
