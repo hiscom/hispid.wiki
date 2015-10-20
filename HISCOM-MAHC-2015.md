@@ -10,6 +10,8 @@ Fields
 * identification method (vocabulary)
 * permit fields
 
+verbatim vs interpreted data
+
 Github and wiki
 Process
 
