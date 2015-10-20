@@ -8,6 +8,7 @@ Fields
 * locality, verbatimLocality
 * Geodetic Datum (epsg codes)
 * identification method (vocabulary)
+* permit fields
 
 Github and wiki
 Process
