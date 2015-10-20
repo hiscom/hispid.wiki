@@ -5,6 +5,7 @@ Fields
 * associatedSequences
 * Event fields (habitat etc)
 * collectingTripName (parentEventID)
+* locality, verbatimLocality
 
 Github and wiki
 Process
