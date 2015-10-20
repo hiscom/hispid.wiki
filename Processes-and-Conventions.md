@@ -14,6 +14,8 @@ Steps for modifying HISPID
 * issue closed
 
 
+# Submission of proposed changes to standards
+What is process for submitting changes to other standards? (e.g., DWC)
 
 
 ## Key files
