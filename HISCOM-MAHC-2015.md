@@ -6,6 +6,7 @@ Fields
 * Event fields (habitat etc)
 * collectingTripName (parentEventID)
 * locality, verbatimLocality
+* Geodetic Datum (epsg codes)
 
 Github and wiki
 Process
