@@ -1,3 +1,21 @@
+Steps for modifying HISPID
+* issue to be raised in Github - document issue
+ * appropriate labels to be added
+* discussion via Github to gather background
+* agreement to vote online vs discussion at HISCOM meeting or teleconference
+* resolution/final proposal - added as the final comment on the issue 
+ * if new term or modification this should include properties for the concept
+* formally agreement ot accept change
+ * new term added to the history document, cross reference between old and new term
+ * terms.rdf summary of the new term
+ * vocabulary xml updated if needed
+* html created from the terms.rdf
+* (PDF created from terms.rdf + vocabulary)
+* issue closed
+
+
+
+
 ## Key files
 
 normative document = html
@@ -7,12 +25,11 @@ vocabulary/*.xml
 
 
 ## Modifying terms
-* issue to be logged for terms to add/modified
- * backgound/explanation to be provided
+Add details here...
 
 
 ## Modifying vocabulary
-* each vocabulary is xml file
+Add details here...
 
 
 # Branching Conventions
