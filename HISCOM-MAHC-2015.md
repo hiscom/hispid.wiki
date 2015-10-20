@@ -4,6 +4,7 @@ Fields
 * disposition
 * associatedSequences
 * Event fields (habitat etc)
+* collectingTripName (parentEventID)
 
 Github and wiki
 Process
