@@ -11,7 +11,9 @@ Fields
 * permit fields
 
 verbatim vs interpreted data
+now includes images
 
 Github and wiki
 Process
+
 
