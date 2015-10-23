@@ -3,6 +3,7 @@ Steps for modifying HISPID
  * appropriate labels to be added
 * discussion via Github to gather background
 * agreement to vote online vs discussion at HISCOM meeting or teleconference
+* reminder of pending change sent to HISCOM list
 * resolution/final proposal - added as the final comment on the issue 
  * if new term or modification this should include properties for the concept
 * formally agreement ot accept change
