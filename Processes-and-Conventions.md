@@ -6,10 +6,10 @@ Steps for modifying HISPID
 * reminder of pending change sent to HISCOM list
 * resolution/final proposal - added as the final comment on the issue 
  * if new term or modification this should include properties for the concept
-* formally agreement ot accept change
+* formally agreement to accept change
  * new term added to the history document, cross reference between old and new term
  * terms.rdf summary of the new term
- * vocabulary xml updated if needed
+ * vocabulary xml updated as needed
 * html created from the terms.rdf
 * (PDF created from terms.rdf + vocabulary)
 * issue closed
