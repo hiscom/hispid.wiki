@@ -2,6 +2,7 @@ Steps for modifying HISPID
 * issue to be raised in Github - document issue
  * appropriate labels to be added
 * discussion via Github to gather background
+* agreed issue manager to drive item through process
 * agreement to vote online vs discussion at HISCOM meeting or teleconference
 * reminder of pending change sent to HISCOM list
 * resolution/final proposal - added as the final comment on the issue 
